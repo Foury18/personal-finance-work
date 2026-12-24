@@ -1,0 +1,7 @@
+[
+  {"date":"2026-02-03","type":"income","kopecks":4500000,"category":"Зарплата"},
+  {"date":"2026-02-10","type":"expense","kopecks":125050,"category":"Продукты"},
+  {"date":"2026-02-15","type":"expense","kopecks":30000,"category":"Транспорт"},
+  {"date":"2026-02-28","type":"expense","kopecks":49950,"category":"Продукты"},
+  {"date":"2026-03-01","type":"expense","kopecks":50000,"category":"Транспорт"}
+]
